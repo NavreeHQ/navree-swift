@@ -31,7 +31,7 @@ let package = Package(
 // that scripts/build-core.sh makes into NavreeCore.xcframework (never
 // committed; run it before the first build), and the Swift class over them.
 package.targets += [
-    .binaryTarget(name: "NavreeCore", url: "https://github.com/NavreeHQ/navree/releases/download/v1.7.0/NavreeCore.xcframework.zip", checksum: "73ef658edc6b4e81ca39503cb93ac569cf02f254408633d06e2ec4bb89698b5b"),
+    .binaryTarget(name: "NavreeCore", url: "https://github.com/NavreeHQ/navree/releases/download/v1.8.0/NavreeCore.xcframework.zip", checksum: "c653967c7b3989d4ed347c69399d8cef269ca0d8260a7fb592f7c5cfbfaca2d1"),
     .target(
         name: "NavreeCoreBridge",
         dependencies: ["NavreeCore"],
